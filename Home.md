@@ -1,5 +1,5 @@
 TODO:
 - update projects section
-- static IP address
 - HTTPS
 - move to different glcoud account
+- make `deploy-production` job run on `master` branch only
