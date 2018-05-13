@@ -3,3 +3,4 @@ TODO:
 - update PDF
 - HTTPS
 - make `deploy-production` job run on `master` branch only
+- custom page for 404s
