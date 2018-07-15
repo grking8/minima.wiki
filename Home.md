@@ -6,5 +6,3 @@ TODO:
 - custom page for 404s
 - update favicon
 - github services deprecation - update for Dockerhub
-- change `git server` to `git host` in wiki diagram
-- wiki typos
